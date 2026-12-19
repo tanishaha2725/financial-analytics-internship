@@ -18,11 +18,11 @@ Global Superstore (Kaggle, `apoorvaappz/global-super-store-dataset`):
 - [x] Week 1: Data collection and preprocessing
 - [x] Week 2: Exploratory data analysis and visualisation
 - [x] Week 3: KPI development and profitability analysis
-- [ ] Week 4: Interactive dashboard (Power BI / Tableau)
-- [ ] Week 5: SQL analytics
-- [ ] Week 6: Advanced NumPy, Pandas and visualisation
-- [ ] Week 7: Reporting and data storytelling
-- [ ] Week 8: Final integration and presentation
+- [x] Week 4: Interactive dashboard (Power BI / Tableau)
+- [x] Week 5: SQL analytics
+- [x] Week 6: Advanced NumPy, Pandas and visualisation
+- [x] Week 7: Reporting and data storytelling
+- [x] Week 8: Final integration and presentation
 
 ## Week 1 key findings
 - Total sales 12.64M; gross profit 11.6% of sales, but net margin only 0.91% after shipping costs.
@@ -44,3 +44,9 @@ Global Superstore (Kaggle, `apoorvaappz/global-super-store-dataset`):
 
 ## Tools
 Python, NumPy, Pandas, Matplotlib, Seaborn, Jupyter, Git.
+
+## Weeks 5-8 key results
+- Week 5: star-schema database, 22 SQL queries, all 15 validation checks match Python.
+- Week 6: forecast tested on 2014 (11% average error); each extra point of average discount lowers margin by about 1.45 points.
+- Week 7: sales grew about 24% a year, but net margin is 0.91%; discounts above 20% lose about 1.02M, Furniture loses 155K, and premium shipping loses 140K.
+- Week 8: Excel analysis with live formulas, a 14-slide presentation, and a two-page Power BI dashboard.
